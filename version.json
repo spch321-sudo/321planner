@@ -1,6 +1,6 @@
 {
-  "v": "v2026.1111.0747-k321-lg1111-st1205-pn1220-gn1220bc-bg1221h-sp1222-pn1222-xc1224",
-  "version": "v2026.1111.0747-k321-lg1111-st1205-pn1220-gn1220bc-bg1221h-sp1222-pn1222-xc1224",
+  "v": "v2026.1111.0747-k321-lg1111-st1205-pn1220-gn1220bc-bg1221h-sp1222-pn1222-xc1224-sh1226",
+  "version": "v2026.1111.0747-k321-lg1111-st1205-pn1220-gn1220bc-bg1221h-sp1222-pn1222-xc1224-sh1226",
   "notes": "支援 ?lang321= 由空中團契／小智問答帶入語言：從空中團契或小智點進來，自動用相同語言開啟。",
   "notes_sc": "支持 ?lang321= 由空中团契／小智问答带入语言：从空中团契或小智点进来，自动用相同语言打开。",
   "notes_en": "Supports ?lang321=: opened from the fellowship app or Xiaozhi, it now opens in the same language."
